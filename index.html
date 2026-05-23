@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yalan Dedektörü PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="detector-container">
+        <header>
+            <h1>YALAN DEDEKTÖRÜ <span class="v3">V3.0</span></h1>
+            <div class="status-indicator">SİSTEM HAZIR</div>
+        </header>
+
+        <div class="scanner-box">
+            <div class="visualizer-container">
+                <canvas id="waveform"></canvas>
+            </div>
+            <div class="scan-line"></div>
+            <div class="overlay-text" id="status-text">BEKLEMEDE...</div>
+        </div>
+
+        <div class="stats-panel">
+            <div class="stat">
+                <label>STRES SEVİYESİ</label>
+                <div class="bar-bg"><div class="bar" id="stress-bar"></div></div>
+            </div>
+            <div class="stat">
+                <label>NABIZ HIZI</label>
+                <div class="value" id="pulse-val">72 BPM</div>
+            </div>
+        </div>
+
+        <div class="result-area" id="result-screen">
+            <div class="result-box" id="result-box">
+                <h2 id="result-percent">%0</h2>
+                <h3 id="result-label">ANALİZ EDİLİYOR...</h3>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn">KAYDI BAŞLAT</button>
+            <button id="resetBtn" class="btn hidden">TEKRAR DENE</button>
+        </div>
+    </div>
+
+    <!-- Ses Dosyası Güncellendi -->
+    <audio id="scanSound" src="scan.mp3" loop></audio>
+    <audio id="resultSound" src="Kılıçdaroğlu konyayı kazanmış ne din len_[cut_3sec].mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
